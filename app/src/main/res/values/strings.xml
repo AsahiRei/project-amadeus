@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Amadeus</string>
+    <string name="todo">TODO</string>
+    <string name="developed_by_arn_christian">Developed by Arn Christian</string>
+    <string name="connecting_to_amadeus">Connecting to Amadeus</string>
+    <string name="makise_kurisu_amadeus">Makise Kurisu (Amadeus)</string>
+    <string name="todos">TODO</string>
+    <string name="response_text">Response Text</string>
+    <string name="amadeus_system">AMADEUS SYSTEM</string>
+    <string name="compiler">Compiler</string>
+    <string name="hold_to_speak">Hold to speak</string>
+</resources>
